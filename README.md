@@ -4,7 +4,7 @@
 
 # Soikat Saha
 
-Hello, smart people! Soikat here. I’m a rising senior at Gettysburg College studying Computer Science and Mathematics, with a minor in Data Science.
+Hello, smart people! Soikat here. I’m a senior at Gettysburg College studying Computer Science and Mathematics, with a minor in Data Science.
 
 I like building software that solves real problems in a way people actually enjoy using. I believe it with all my heart: good software is not just “it works,” it’s also clear, intuitive, and pleasant to interact with. I care a lot about the details (which sometimes lead to overthinking): how quickly someone understands a screen, whether the flow feels natural, whether the logic behind the scenes stays clean and maintainable, and whether the final product removes friction instead of adding it. I enjoy combining engineering with design thinking so I can build things that are technically solid but still feel human. I also enjoy UI, UX, and design in general.
 
